@@ -1,0 +1,17 @@
+{
+  "num_classes": 4,
+  "num_keypoints": 17,
+  "keypoint_dim": 3,
+  "sequence_length": 80,
+  "hidden_dim": 256,
+  "num_heads": 8,
+  "num_layers": 6,
+  "device": "cuda",
+  "model_path": "checkpoints\\best_model.pt",
+  "class_names": [
+    "Class 0",
+    "Class 1",
+    "Class 2",
+    "Class 3"
+  ]
+}

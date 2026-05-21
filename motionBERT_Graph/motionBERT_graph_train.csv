@@ -1,0 +1,2 @@
+model,best_val_acc,precision,recall,f1_score,params_million,model_size_mb,fps
+MotionBERT_GraphTransformer,0.9003427265803503,0.9016591389037,0.9020623505233665,0.9011992052356592,2.58522,9.881667137145996,332.57572752506246
